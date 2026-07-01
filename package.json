@@ -1,0 +1,32 @@
+{
+  "name": "storage-management",
+  "version": "1.0.0",
+  "description": "Restful API for storage management",
+  "main": "./dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/main.js",
+    "dev": "tsx --watch ./src/main.ts"
+  },
+  "keywords": [
+    "Typescript",
+    "Node.js",
+    "Express",
+    "SQL",
+    "PostgreSQL",
+    "API"
+  ],
+  "author": "Mohamed Fares",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.0",
+    "tsx": "^4.22.4"
+  }
+}
