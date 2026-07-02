@@ -11,6 +11,7 @@ database/
 *.sqlite*
 *.sql
 
+.dockerignore
 Dockerfile
 docker-compose.yaml
 
