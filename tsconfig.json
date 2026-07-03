@@ -38,5 +38,12 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true
-  }
+  },
+  "include": ["src/**/*"],
+  "exclude": [
+    "node_modules/**/*",
+    "config/config.cjs",
+    "jest.config.js",
+    ".sequelizerc"
+  ]
 }
