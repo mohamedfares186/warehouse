@@ -6,14 +6,7 @@ const { combine, timestamp, json, colorize, printf } = format;
 const jsonFormat = combine(timestamp(), json());
 
 export const logger = createLogger({
-  format: combine(
-    colorize(),
-    timestamp(),
-    printf(({ timestamp, level, message }) => {
-      return `[${timestamp}] ${level}: ${message}`;
-    }),
-    jsonFormat,
-  ),
+  format: combine(colorize(), timestamp(), json()),
   transports: [
     new transports.Console({
       level: "debug",
