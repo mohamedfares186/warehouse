@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import { logger } from "../middlewares/logger.js";
 // Avoid importing internal path 'nodemailer/lib/smtp-transport' which may not have
 // type declarations. Use nodemailer's built-in TransportOptions type instead.
 
@@ -47,10 +48,10 @@ class SendEmail {
 
     try {
       const info = await transporter.sendMail(mailOptions);
-      console.log("Email sent: ", info.response);
+      logger.info("Email sent: ", info.response);
       return { success: true, messageId: info.messageId };
     } catch (error) {
-      console.log("Error sending email: ", error);
+      logger.error("Error sending email: ", error);
       Error("Email sending failed");
     }
   }

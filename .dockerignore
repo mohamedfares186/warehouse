@@ -6,6 +6,9 @@ node_modules/
 dist/
 tests/
 
+logs/
+*.log
+
 database/
 *.db
 *.sqlite*
