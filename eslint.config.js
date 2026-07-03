@@ -10,6 +10,12 @@ export default defineConfig([
     extends: ["js/recommended"],
     languageOptions: { globals: globals.node },
   },
-  globalIgnores(["node_modules/**", "dist/**"]),
+  globalIgnores([
+    "node_modules/**",
+    "dist/**",
+    "jest.config.js",
+    "config/config.cjs",
+    ".sequelizerc",
+  ]),
   tseslint.configs.recommended,
 ]);
